@@ -1,3 +1,3 @@
 # learning-log
 
-# Dec 17: set up GitHub
+Dec 17: set up GitHub
